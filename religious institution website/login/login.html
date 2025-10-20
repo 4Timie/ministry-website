@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Login Page</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Header -->
+<header id="header">
+  <div id="logoContainer">
+    <img src="/images/logo.png" id="churchLogo" alt="Church Logo" >
+    <h2 id="logoText">Living Faith Church, {{Area}}, {{State}} </h2>
+  </div>
+</header>
+
+<!-- Login Card -->
+ <div class="card-container">  
+  <div id="login-card"> 
+  <p id="usernameHeader"> <strong> Username</strong> </p>
+    <input type="text" id="username" required placeholder="enter your username"> <br>
+   <p id="passwordHeader"> <strong> Password </strong> </p>
+     <input type="password" id="password" required  placeholder="enter your password"> <br>
+    <button id="login-submit"> Sign in </button> <br>
+    <h5> Forgot your login details? <a href="https://www.work.com">Click here</a> </h5>
+  </div>
+  </div>
+ 
+
+ <!-- Footer -->
+  <footer id="footer" role="contentinfo">
+    <div class="footer-content">
+        <p id="footerPar">Created by <strong id="footerStrong">AIK &reg;</strong> &mdash; All rights reserved</p>
+    </div>
+</footer>
+
+ <script src="/login/script.js"></script>
+
+</body>
+</html>
